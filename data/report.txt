@@ -1,0 +1,6 @@
+=========== LOG REPORT ===========
+Total Logs : 10
+INFO Logs : 4
+WARNING Logs : 2
+ERROR Logs : 4
+==================================
